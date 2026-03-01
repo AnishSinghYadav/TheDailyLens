@@ -41,7 +41,7 @@ An AI-powered Streamlit web application that can:
 ## ⚙️ Installation
 
 1.  Clone Repo
-
+cd https://github.com/AnishSinghYadav/TheDailyLens.git
 2.  Create Virtual Environment
 
 Mac/Linux: python3 -m venv venv source venv/bin/activate
