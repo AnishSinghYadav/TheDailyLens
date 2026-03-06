@@ -38,6 +38,12 @@ An AI-powered Streamlit web application that can:
 -   Google Gemini API
 -   Python NLP
 
+## Demo Screenshots
+<img width="1710" height="821" alt="Screenshot 2026-03-06 at 3 02 22 PM" src="https://github.com/user-attachments/assets/a5ed7b8d-682e-4a19-961a-70a1f2c0e440" />
+<img width="1710" height="926" alt="Screenshot 2026-03-06 at 3 09 24 PM" src="https://github.com/user-attachments/assets/11165792-0320-4ae6-929d-4e4644c43b98" />
+<img width="1710" height="956" alt="Screenshot 2026-03-06 at 3 06 57 PM" src="https://github.com/user-attachments/assets/f0af970b-cfa4-4e1c-812d-b86fab990240" />
+
+
 ## ⚙️ Installation
 
 1.  Clone Repo
